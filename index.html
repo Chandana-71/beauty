@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Beauty Bliss Salon</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+<body>
+
+  <!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light shadow-sm custom-navbar">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-uppercase logo-text" href="index.html">Beauty Bliss</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+        <li class="nav-item"><a class="nav-link" href="appointment.html">Book Now</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Custom Navbar CSS -->
+<style>
+/* Navbar background gradient and spacing */
+.custom-navbar {
+  background: linear-gradient(90deg, #fff0f5, #ffe4ec);
+  padding: 15px 0;
+  border-bottom: 2px solid #f8bbd0;
+}
+
+/* Brand logo text */
+.logo-text {
+  color: #c2185b !important;
+  font-family: "Playfair Display", serif;
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  transition: color 0.3s ease;
+}
+
+.logo-text:hover {
+  color: #ad1457 !important;
+}
+
+/* Navbar links */
+.navbar-nav .nav-link {
+  color: #555 !important;
+  font-weight: 500;
+  margin-left: 18px;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Pink underline animation */
+.navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  width: 0%;
+  height: 2px;
+  background-color: #c2185b;
+  transition: width 0.3s ease;
+}
+
+/* Hover and active effects */
+.navbar-nav .nav-link:hover,
+.navbar-nav .nav-link.active {
+  color: #c2185b !important;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link.active::after {
+  width: 100%;
+}
+
+/* Navbar shadow and animation */
+.custom-navbar {
+  box-shadow: 0 2px 10px rgba(194, 24, 91, 0.1);
+  transition: all 0.3s ease-in-out;
+}
+
+.custom-navbar:hover {
+  box-shadow: 0 3px 15px rgba(194, 24, 91, 0.2);
+}
+
+/* Mobile menu background */
+@media (max-width: 991px) {
+  .navbar-nav {
+    background: #fff0f5;
+    padding: 10px;
+    border-radius: 10px;
+  }
+}
+</style>
+
+
+ <!-- Hero Section Carousel -->
+<section id="hero">
+  <div id="beautyBlissCarousel" class="carousel slide" data-bs-ride="carousel">
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#beautyBlissCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+      <button type="button" data-bs-target="#beautyBlissCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+      <button type="button" data-bs-target="#beautyBlissCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      <button type="button" data-bs-target="#beautyBlissCarousel" data-bs-slide-to="3" aria-label="Slide 4"></button>
+    </div>
+
+    <!-- Slides -->
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <img src="images/beauty1.jpg" class="d-block w-100 img-fluid" alt="Slide 1">
+        <div class="carousel-caption d-block">
+          <h1 class="display-4">Welcome to Beauty Bliss</h1>
+          <p>Enhance your natural beauty with our premium products.</p>
+          <a href="#shop" class="btn btn-primary btn-lg">Shop Now</a>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <img src="images/beauty2.webp" class="d-block w-100 img-fluid" alt="Slide 2">
+        <div class="carousel-caption d-block">
+          <h1 class="display-4">Skincare Essentials</h1>
+          <p>Discover our range of nourishing skincare solutions.</p>
+          <a href="#products" class="btn btn-primary btn-lg">Explore</a>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="carousel-item">
+        <img src="images/beauty3.webp" class="d-block w-100 img-fluid" alt="Slide 3">
+        <div class="carousel-caption d-block">
+          <h1 class="display-4">Luxury Makeup</h1>
+          <p>Unleash your style with our premium makeup collection.</p>
+          <a href="#makeup" class="btn btn-primary btn-lg">Shop Now</a>
+        </div>
+      </div>
+      <!-- Slide 4 -->
+      <div class="carousel-item">
+        <img src="images/beauty4.png" class="d-block w-100 img-fluid" alt="Slide 4">
+        <div class="carousel-caption d-block">
+          <h1 class="display-4">Pamper Yourself</h1>
+          <p>Relax, rejuvenate, and feel confident every day.</p>
+          <a href="#services" class="btn btn-primary btn-lg">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#beautyBlissCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#beautyBlissCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      <span class="visually-hidden">Next</span>
+    </button>
+  </div>
+</section>
+<!-- About Section -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+      
+
+     
+
+      <!-- Text Side -->
+      <div class="col-md-6">
+        <h2 class="fw-bold mb-3" style="color:#c2185b; font-family:'Playfair Display', serif;">Welcome to Beauty Bliss</h2>
+        <p class="text-muted mb-4">
+          At <strong>Beauty Bliss</strong>, we believe beauty is more than skin deep — it’s an experience of self-love, confidence, and care.  
+          Step into our serene space where luxury meets comfort, and let our expert stylists and therapists pamper you with personalized treatments that bring out your natural glow.
+        </p>
+        <p class="text-muted mb-4">
+          Whether you're preparing for a special occasion or simply taking time to relax, our team ensures every visit is filled with warmth, professionalism, and blissful rejuvenation.
+        </p>
+        <a href="about.html" class="btn rounded-pill px-4 py-2" style="background-color:#c2185b; color:white; border:none;">Learn More</a>
+      </div>
+  </div>
+</section>
+
+    <footer class="pt-5 pb-4" style="background-color:#ffe6f0; color:#333;">
+  <div class="container">
+    <div class="row">
+
+      
+
+      <!-- Quick Links -->
+      <div class="col-md-2 mb-4">
+        <h5 class="fw-bold" style="color:#c2185b;">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-dark text-decoration-none">Home</a></li>
+          <li><a href="about.html" class="text-dark text-decoration-none">About Us</a></li>
+          <li><a href="services.html" class="text-dark text-decoration-none">Services</a></li>
+          <li><a href="contact.html" class="text-dark text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold" style="color:#c2185b;">Our Services</h5>
+        <ul class="list-unstyled">
+          <li><a href="services.html#hair" class="text-dark text-decoration-none">Hair Care</a></li>
+          <li><a href="services.html#skin" class="text-dark text-decoration-none">Skin Care</a></li>
+          <li><a href="services.html#spa" class="text-dark text-decoration-none">Spa Treatments</a></li>
+          <li><a href="services.html#makeup" class="text-dark text-decoration-none">Makeup</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold" style="color:#c2185b;">Contact Us</h5>
+        <p class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i>T Nagar, Chennai</p>
+        <p class="mb-1"><i class="bi bi-telephone-fill me-2"></i>+91 6369333452</p>
+        <p class="mb-1"><i class="bi bi-envelope-fill me-2"></i>beautybliss@gmail.com</p>
+        <div class="mt-2">
+          <a href="#" class="text-dark me-2"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-dark me-2"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-dark me-2"><i class="bi bi-twitter"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr style="border-color:#c2185b;">
+
+    <div class="text-center pt-3" style="color:#c2185b;">
+      &copy; 2025 <strong>Beauty Bliss</strong>. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>

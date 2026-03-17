@@ -1,0 +1,77 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@600;700&display=swap');
+
+
+
+
+/* Hero Section Styling */
+#hero {
+  position: relative;
+  height: 90vh; /* Full viewport height */
+  overflow: hidden;
+}
+
+/* Carousel slides */
+#hero .carousel-item {
+  height: 90vh;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+/* Pink overlay for better text readability */
+#hero .carousel-item::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 182, 193, 0.4); /* Light pink overlay */
+  z-index: 1;
+}
+
+/* Carousel captions */
+#hero .carousel-caption {
+  bottom: 20%;
+  z-index: 2;
+  text-align: left;
+}
+
+#hero .carousel-caption h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #c2185b; /* Deep pink heading */
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.3);
+}
+
+#hero .carousel-caption p {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.2rem;
+  color: #ffe4e1; /* Soft pink text */
+  margin-bottom: 20px;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+}
+
+/* Buttons with pink gradient */
+#hero .carousel-caption .btn {
+  background: linear-gradient(45deg, #ff69b4, #ff1493);
+  border: none;
+  font-weight: 600;
+  padding: 12px 30px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  color: #fff;
+}
+
+#hero .carousel-caption .btn:hover {
+  background: linear-gradient(45deg, #ff1493, #ff69b4);
+  transform: scale(1.05);
+}
+
+
+
+
+
+

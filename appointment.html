@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book an Appointment</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #ffe6f0; /* Soft pink background */
+      font-family: Arial, sans-serif;
+    }
+    .appointment-section {
+      padding: 60px 0;
+    }
+    .appointment-card {
+      background-color: #fff0f5; /* Light pink card */
+      border-radius: 20px;
+      padding: 35px;
+      box-shadow: 0 10px 30px rgba(255, 105, 180, 0.2); /* Pink shadow */
+    }
+    .appointment-card h2 {
+      margin-bottom: 25px;
+      font-weight: 700;
+      color: #ff4c8b; /* Deep pink heading */
+      text-align: center;
+    }
+    .form-control:focus {
+      border-color: #ff4c8b;
+      box-shadow: 0 0 0 0.2rem rgba(255, 76, 139, 0.25);
+    }
+    .btn-primary {
+      background-color: #ff4c8b; /* Deep pink button */
+      border-color: #ff4c8b;
+      font-weight: 600;
+    }
+    .btn-primary:hover {
+      background-color: #ff1f66;
+      border-color: #ff1f66;
+    }
+    label {
+      color: #ff4c8b; /* Pink labels */
+      font-weight: 500;
+    }
+    select.form-select, input.form-control {
+      background-color: #fff0f5;
+    }
+  </style>
+</head>
+<body>
+
+  <section class="appointment-section">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-6 col-md-8">
+          <div class="appointment-card">
+            <h2>Book an Appointment</h2>
+            <form action="https://formspree.io/f/mzzjjyvk" method="POST">
+
+              <div class="mb-3">
+                <label for="name" class="form-label">Full Name</label>
+                <input type="text" class="form-control" id="name" placeholder="Enter your full name" required>
+              </div>
+              <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+              </div>
+              <div class="mb-3">
+                <label for="phone" class="form-label">Phone Number</label>
+                <input type="tel" class="form-control" id="phone" placeholder="Enter your phone number" required>
+              </div>
+              <div class="mb-3">
+                <label for="service" class="form-label">Select Service</label>
+                <select class="form-select" id="service" required>
+                  <option selected disabled>Choose a service</option>
+                  <option>Haircut</option>
+                  <option>Facial</option>
+                  <option>Massage</option>
+                  <option>Manicure & Pedicure</option>
+                </select>
+              </div>
+              <div class="mb-3">
+                <label for="date" class="form-label">Preferred Date</label>
+                <input type="date" class="form-control" id="date" required>
+              </div>
+              <div class="mb-3">
+                <label for="time" class="form-label">Preferred Time</label>
+                <input type="time" class="form-control" id="time" required>
+              </div>
+              <div class="d-grid mt-4">
+                <button type="submit" class="btn btn-primary btn-lg">Book Appointment</button>
+              </div>
+              <div id="success-message" class="alert alert-success mt-3" style="display: none;">
+  Thank you! Your appointment has been booked.
+</div>
+
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+  const form = document.querySelector('form');
+  const successMessage = document.getElementById('success-message');
+
+  form.addEventListener('submit', function(event) {
+    event.preventDefault(); // Prevent default form submission
+    const formData = new FormData(form);
+
+    fetch(form.action, {
+      method: form.method,
+      body: formData,
+      headers: {
+        'Accept': 'application/json'
+      }
+    }).then(response => {
+      if (response.ok) {
+        successMessage.style.display = 'block'; // Show success message
+        form.reset(); // Reset the form
+      } else {
+        alert('Oops! Something went wrong. Please try again.');
+      }
+    }).catch(error => {
+      alert('Oops! Something went wrong. Please try again.');
+    });
+  });
+</script>
+
+</body>
+</html>
